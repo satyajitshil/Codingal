@@ -2,7 +2,7 @@ import pygame
 
 def main():
     pygame.init
-    screen = pygame.display.set_mode((1000,1000))
+    screen = pygame.display.set_mode((2000,2000))
     pygame.display.set_caption("Color Changing and Moving Sprite :)")
 
     colors = {
